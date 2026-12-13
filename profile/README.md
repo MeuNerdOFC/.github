@@ -47,7 +47,7 @@ Apps próprios, feitos para quem usa o celular como PC, joga e emula no Android.
 | 👾 **Meu Nerd OFC** | Android | App oficial da comunidade: conteúdo, tutoriais, novidades e acesso aos downloads | [Downloads oficiais](https://meunerdofc.meunerdofc.workers.dev/#/downloads) |
 | 📈 **Overlay Monitor Nerd** | Android | Monitor de desempenho em tempo real sobre jogos e apps: FPS e uso do aparelho na tela | [Downloads oficiais](https://meunerdofc.meunerdofc.workers.dev/#/downloads) |
 | 🚀 **Launcher MeuNerd OFC** | Android | Launcher oficial MeuNerd OFC para deixar a tela inicial no estilo da comunidade | [Downloads oficiais](https://meunerdofc.meunerdofc.workers.dev/#/downloads) |
-| 🎮 **Legion Games** | Android · Flutter/Dart | Hub/catálogo de jogos em código aberto, projeto educacional mantido no GitHub do criador | [Repositório](https://github.com/MeuNerd/legion-games-app) |
+
 
 <div align="center">
 <img src="https://raw.githubusercontent.com/MeuNerd/MeuNerd/main/assets/icone-camera-usb-nerd-v1-512.png" width="110" alt="Ícone oficial do app Câmera USB Nerd" />
